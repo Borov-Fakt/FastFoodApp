@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange_main">#FF9800</color>
+    <color name="green_accent">#43A047</color>
+    <color name="gray_light">#F5F5F5</color>
+
+    <color name="slide_1">#FF5722</color>
+    <color name="slide_2">#2196F3</color>
+    <color name="slide_3">#4CAF50</color>
+    <color name="slide_4">#FFC107</color>
+    <color name="slide_5">#9C27B0</color>
+    <color name="search_bg">#F0F0F0</color>
+</resources>

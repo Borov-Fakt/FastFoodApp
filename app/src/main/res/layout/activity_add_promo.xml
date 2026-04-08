@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⬅ Назад"
+            android:textSize="18sp"
+            android:textColor="#2196F3"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Создать Акцию"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:layout_marginBottom="24dp"/>
+
+        <ImageView
+            android:id="@+id/imgPromoPreview"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            android:background="#E0E0E0"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnSelectPromoImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Выбрать фото"
+            android:backgroundTint="#2196F3"
+            android:textColor="#FFF"
+            android:layout_marginBottom="24dp"/>
+
+        <EditText
+            android:id="@+id/etPromoTitle"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Название акции (напр. Комбо Месяца)"
+            android:background="#FFF"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp"
+            android:elevation="2dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Выберите товары, входящие в акцию:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp"
+            android:textColor="#000"/>
+
+        <LinearLayout
+            android:id="@+id/llProductCheckboxes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="32dp"/>
+
+        <Button
+            android:id="@+id/btnSavePromo"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Сохранить Акцию"
+            android:backgroundTint="@color/orange_main"
+            android:textColor="#FFF"
+            android:textSize="18sp"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+</ScrollView>
